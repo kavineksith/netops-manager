@@ -1,0 +1,4 @@
+netops-report-*.txt
+*.log
+*.pcap
+.publish-work/
