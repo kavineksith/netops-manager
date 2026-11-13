@@ -1,0 +1,3 @@
+# ShellCheck configuration
+shell=bash
+external-sources=true
